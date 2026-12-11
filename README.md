@@ -133,7 +133,7 @@ This project was developed to practice and apply:
 
 - GitHub: [Basmala-Amr-7](https://github.com/Basmala-Amr-7)
 - Project Repository: [Madrasty – School Clinic](https://github.com/Basmala-Amr-7/Madrasty-School-Clinic)
-- Live Demo: [Open Project](https://madrasty-school-clinic.vercel.app/)
+- Live Demo: [Open Project](https://madrasty-school-clinic-eta.vercel.app)
 - LinkedIn: [Basmala Amr](https://www.linkedin.com/in/basmala-amr-76aa8a37a/)
 
 ---
