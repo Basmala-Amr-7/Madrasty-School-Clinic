@@ -1,0 +1,622 @@
+body {
+    background-color: #F7F7F7;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* start Hero Section */
+.home-hero {
+    background-image: linear-gradient(rgba(149, 152, 151, 0.406), rgba(102, 104, 103, 0.156)), url(../img/download.jpg);
+    background-size: cover;
+    min-height: 700px;
+}
+
+.home-hero .home-navbar img {
+    width: 200px;
+    margin-top: 5px;
+}
+
+.home-hero .home-navbar a {
+    padding: 30px;
+    font-family: serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.home-hero .home-navbar button {
+    padding: 8px 20px;
+    background-color: #F47C68;
+    border-radius: 6px;
+    border: none;
+    margin-top: 30px;
+    font-family: serif;
+    font-size: 18px;
+}
+
+.home-hero .container .row p {
+    background-color: #478b71a0;
+    padding: 30px;
+    font-size: 35px;
+    margin-top: 30px;
+    border-radius: 13px;
+    font-family: monospace;
+    min-height: 300px;
+}
+
+/* end Hero Section */
+
+
+
+/* <!--start School Clinic Section --> */
+.home-school-clinic {
+    min-height: 600px;
+}
+
+.home-school-clinic .home-school-clinic-title {
+    width: fit-content;
+    margin: auto;
+    border-bottom: #e78217 solid 5px;
+    padding-top: 50px;
+    padding-bottom: 12px;
+    text-align: center;
+    color: #174F53;
+    font-size: 28px;
+    font-family: Sans-serif;
+    font-weight: 500;
+}
+
+.home-school-clinic .home-school-clinic-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 90px;
+}
+
+.home-school-clinic .home-school-clinic-container img {
+    width: 600px;
+    margin-right: 15px;
+}
+
+.home-school-clinic .home-school-clinic-container .home-school-clinic-content {
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+
+.home-school-clinic .home-school-clinic-container .home-school-clinic-content h3 {
+    color: #48A7B2;
+    font-size: 25px;
+}
+
+.home-school-clinic .home-school-clinic-container .home-school-clinic-content p {
+    color: black;
+    font-size: 18px;
+}
+
+/* <!--end School Clinic Section --> */
+
+
+/* <!--start Clinic Services --> */
+.home-clinic-services {
+    min-height: 700px;
+    padding: 40px 0 80px;
+    background-image: url(../img/Path-62.png), url(../img/i-love-my-job-so-much_329181-2178.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    letter-spacing: normal;
+}
+
+.home-clinic-services h2 {
+    color: white;
+    font-family: sans-serif;
+    margin-bottom: 70px;
+}
+
+.home-clinic-services .home-clinic-service-card {
+    background-color: white;
+    min-height: 400px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.home-clinic-services .home-clinic-service-card img {
+    width: 250px;
+    height: 210px;
+    padding: 10px;
+}
+
+.home-clinic-services .home-clinic-service-card .home-clinic-service-card-content {
+    padding: 8px;
+}
+
+.home-clinic-services .home-clinic-service-card .home-clinic-service-card-content h4 {
+    text-align: left;
+    margin-bottom: 10px;
+    color: #4A9BA5;
+    font-size: 20px;
+}
+
+.home-clinic-services .home-clinic-service-card .home-clinic-service-card-content p {
+    line-height: 1.5;
+    color: #777777;
+}
+
+/* <!--end Clinic Services --> */
+
+
+/* <!--start Doctors Section --> */
+.home-doctors {
+    min-height: 250px;
+    padding: 20px 10px;
+}
+
+.home-doctors img {
+    width: 200px;
+    margin: 15px;
+    padding: 10px;
+}
+
+/* <!--end Doctors Section --> */
+
+
+/* <!--start Footer Section --> */
+.home-footer {
+    background-color: #0F7B65;
+    border-radius: 150px 150px 0px 0px;
+    padding: 70px 130px 20px;
+    color: white;
+    letter-spacing: normal;
+}
+
+.home-footer .home-footer-school-info .home-footer-school-name {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 100px;
+}
+
+.home-footer .home-footer-school-info .home-footer-school-name h2 {
+    margin-bottom: 15px;
+    font-size: 35px;
+}
+
+.home-footer .home-footer-school-info .home-footer-school-description {
+    line-height: 2.5;
+}
+
+.home-footer .home-footer-school-info .home-footer-school-description h3 {
+    margin-bottom: 20px;
+    font-size: 25px;
+    color: #c8897a;
+}
+
+.home-footer .home-footer-contact .home-footer-social-icon {
+    text-indent: 35px;
+}
+
+.home-footer .home-footer-contact .home-footer-social-icon img {
+    width: 50px;
+    margin-top: 20px;
+    padding: 2px;
+}
+
+.white-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* <!--end Footer Section --> */
+
+
+
+/* -------------------- @media ----------------------- */
+
+@media (min-width: 992px) and (max-width: 1280px) {
+
+    /* Hero Section */
+    .home-hero {
+        min-height: 550px;
+        background-position: right;
+    }
+
+    .home-hero .home-navbar img {
+        width: 160px;
+    }
+
+    .home-hero .home-navbar a {
+        padding: 20px 12px;
+        font-size: 17px;
+    }
+
+    .home-hero .home-navbar button {
+        padding: 6px 15px;
+        font-size: 16px;
+        margin-top: 25px;
+    }
+
+    .home-hero .container .row p {
+        font-size: 30px;
+        padding: 25px;
+        min-height: 280px;
+    }
+
+    /* School Clinic Section */
+    .home-school-clinic {
+        padding-bottom: 60px;
+    }
+
+    .home-school-clinic .home-school-clinic-container {
+        margin-top: 60px;
+    }
+
+    .home-school-clinic .home-school-clinic-container img {
+        width: 45%;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content h3 {
+        font-size: 22px;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content p {
+        font-size: 15px;
+    }
+
+    /* Clinic Services */
+    .home-clinic-services {
+        padding: 60px 0 100px;
+    }
+
+    .home-clinic-services h2 {
+        margin-bottom: 40px;
+    }
+
+    .home-clinic-services .home-clinic-service-card {
+        min-height: 350px;
+        margin: 20px;
+        width: 90%;
+    }
+
+    .home-clinic-services .home-clinic-service-card img {
+        width: 100%;
+        max-width: 170px;
+        height: 160px;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content h4 {
+        font-size: 15px !important;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content p {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    /* Hero Section */
+    .home-hero {
+        min-height: 500px;
+        background-position: right;
+    }
+
+    .home-hero .home-navbar img {
+        width: 130px;
+    }
+
+    .home-hero .home-navbar a {
+        padding: 15px 8px;
+        font-size: 15px;
+    }
+
+    .home-hero .home-navbar button {
+        padding: 5px 10px;
+        margin-top: 25px;
+        font-size: 14px;
+    }
+
+    .home-hero .container .row p {
+        font-size: 27px;
+        padding: 20px;
+        min-height: 270px;
+    }
+
+    /* School Clinic Section */
+    .home-school-clinic {
+        padding-bottom: 50px;
+    }
+
+    .home-school-clinic .home-school-clinic-container {
+        margin: 50px 20px 0;
+    }
+
+    .home-school-clinic .home-school-clinic-container img {
+        width: 42%;
+        margin-right: 15px;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content h3 {
+        font-size: 19px;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content p {
+        font-size: 13px;
+    }
+
+    /* Clinic Services */
+    .home-clinic-services {
+        padding: 50px 0 100px;
+    }
+
+    .home-clinic-services h2 {
+        margin-bottom: 35px;
+        font-size: 25px;
+    }
+
+    .home-clinic-services .home-clinic-service-card {
+        min-height: 350px;
+        margin-bottom: 20px;
+    }
+
+    .home-clinic-services .home-clinic-service-card img {
+        width: 100%;
+        max-width: 250px;
+        height: 160px;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content h4 {
+        font-size: 17px;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content p {
+        font-size: 13px;
+    }
+
+    /* <!--start Doctors Section --> */
+    .home-doctors img {
+        width: 180px;
+        margin: 15px;
+        padding: 15px;
+    }
+
+    /* <!--end Doctors Section --> */
+
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+
+    /* Hero Section */
+    .home-hero {
+        min-height: 450px;
+        background-position: right;
+    }
+
+    .home-hero .home-navbar {
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .home-hero .home-navbar img {
+        width: 110px;
+    }
+
+    .home-hero .home-navbar a {
+        padding: 12px 6px;
+        font-size: 13px;
+    }
+
+    .home-hero .home-navbar button {
+        padding: 5px 10px;
+        margin-top: 15px;
+        font-size: 13px;
+    }
+
+    .home-hero .container .row p {
+        font-size: 24px;
+        padding: 15px;
+        min-height: 250px;
+    }
+
+    /* School Clinic Section */
+    .home-school-clinic {
+        padding-bottom: 40px;
+    }
+
+    .home-school-clinic .home-school-clinic-container {
+        flex-direction: column;
+        margin: 40px 15px 0;
+        text-align: center;
+    }
+
+    .home-school-clinic .home-school-clinic-container img {
+        width: 75%;
+        max-width: 350px;
+        margin: 0 0 25px;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content h3 {
+        font-size: 19px;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content p {
+        font-size: 14px;
+    }
+
+    /* Clinic Services */
+    .home-clinic-services {
+        padding: 40px 0 100px;
+    }
+
+    .home-clinic-services h2 {
+        font-size: 22px;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .home-clinic-services .home-clinic-service-card {
+        min-height: 330px;
+        margin-bottom: 25px;
+    }
+
+    .home-clinic-services .home-clinic-service-card img {
+        width: 100%;
+        max-width: 180px;
+        height: 140px;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content h4 {
+        font-size: 16px;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 575px) {
+
+    /* Hero Section */
+    .home-hero {
+        min-height: 500px;
+        background-position: right;
+        padding-bottom: 30px;
+    }
+
+    .home-hero .home-navbar {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .home-hero .home-navbar img {
+        width: 100px;
+        margin-top: 5px;
+    }
+
+    .home-hero .home-navbar a {
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    .home-hero .home-navbar button {
+        padding: 5px 12px;
+        margin-top: 5px;
+        font-size: 13px;
+    }
+
+    .home-hero .container .row p {
+        font-size: 22px;
+        padding: 15px;
+        margin-top: 25px;
+        min-height: 220px;
+    }
+
+    /* School Clinic Section */
+
+
+    .home-school-clinic .home-school-clinic-title {
+        font-size: 23px;
+        padding-top: 35px;
+    }
+
+    .home-school-clinic .home-school-clinic-container {
+        flex-direction: column;
+        margin: 35px 10px 0;
+        text-align: center;
+    }
+
+    .home-school-clinic .home-school-clinic-container img {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 0 20px;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content {
+        text-align: center;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content h3 {
+        font-size: 18px;
+    }
+
+    .home-school-clinic .home-school-clinic-container .home-school-clinic-content p {
+        font-size: 13px;
+        padding: 5px;
+    }
+
+    /* Clinic Services */
+    .home-clinic-services {
+        padding: 35px 0 100px;
+    }
+
+    .home-clinic-services h2 {
+        font-size: 20px;
+        margin: 15px;
+        text-align: center;
+    }
+
+    .home-clinic-services .home-clinic-service-card {
+        min-height: 300px;
+        max-width: 420px;
+        width: 80%;
+        margin: 15px auto;
+    }
+
+
+    .home-clinic-services .home-clinic-service-card img {
+        width: 100%;
+        max-width: 380px;
+        height: 250px;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content h4 {
+        font-size: 16px;
+    }
+
+    .home-clinic-services .home-clinic-service-card-content p {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+
+    /* <!--start Footer Section --> */
+    .home-footer {
+        padding: 40px 60px 20px;
+    }
+
+    .home-footer .home-footer-school-info {
+        width: 100%;
+    }
+
+    .home-footer .home-footer-school-info .home-footer-school-name {
+        margin-bottom: 20px;
+    }
+
+    .home-footer .home-footer-school-info .home-footer-school-name h2 {
+        margin-bottom: 15px;
+        font-size: 15px;
+    }
+
+    .home-footer .home-footer-school-info .home-footer-school-description {
+        line-height: 1.5;
+    }
+
+    .home-footer .home-footer-school-info .home-footer-school-description h3 {
+        font-size: 19px;
+    }
+
+    .home-footer .home-footer-contact {
+        margin-top: 10px;
+    }
+
+    .home-footer .home-footer-contact .home-footer-social-icon img {
+        width: 30px;
+    }
+
+    /* <!--end Footer Section --> */
+
+}
